@@ -4,12 +4,8 @@
     --white: hsl(0, 0%, 100%);
     --black: hsl(0, 0%, 0%);
     --grey200: hsl(0, 0%, 85%);
-
-
     --font-body: 'Alata', sans-serif;
     --font-heading: 'Josefin Sans', sans-serif;
-
-
     --fs-body: 15px;
 }
 
@@ -22,14 +18,11 @@
 body {
     font-family: var(--font-body);
     font-size: var(--fs-body);
-    background-color: var(--white);
+    background: var(--white);
     color: var(--black);
 }
 
-ul {
-    list-style: none;
-}
-
+ul { list-style: none; }
 a {
     text-decoration: none;
     color: var(--white);
@@ -52,119 +45,118 @@ a {
 }
 
 nav ul {
-display: flex;
-gap: 2rem;
+    display: flex;
+    gap: 2rem;
 }
 
 nav ul li a {
-position: relative;
-font-family: var(--font-body);
+    position: relative;
 }
 
-nav ul li a::after {
-content: '';
-position: absolute;
-left: 0;
-bottom: -5px;
-width: 0;
-height: 2px;
-background: var(--white);
-transition: width .3s;
+nav ul li a::after,
+.pie-links a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    height: 2px;
+    width: 0;
+    background: var(--white);
+    transition: width .3s;
 }
 
-nav ul li a:hover::after {
-width: 100%;
+nav ul li a:hover::after,
+.pie-links a:hover::after {
+    width: 100%;
 }
 
 .contenedor-hero h1 {
-font-family: var(--font-heading);
-font-size: 3rem;
-max-width: 450px;
-border: 2px solid var(--white);
-padding: 1rem 1.5rem;
-text-transform: uppercase;
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    max-width: 450px;
+    border: 2px solid var(--white);
+    padding: 1rem 1.5rem;
+    text-transform: uppercase;
 }
 
 .contenedor-intro {
-display: flex;
-max-width: 1200px;
-margin: 5rem auto;
-gap: 3rem;
-align-items: center;
-padding: 0 1rem;
+    display: flex;
+    max-width: 1200px;
+    margin: 5rem auto;
+    gap: 3rem;
+    align-items: center;
+    padding: 0 1rem;
 }
 
 .intro-texto h2 {
-font-family: var(--font-heading);
-text-transform: uppercase;
-font-size: 2rem;
-margin-bottom: 1rem;
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    font-size: 2rem;
+    margin-bottom: 1rem;
 }
 
 .intro-texto p {
-color: hsl(0, 0%, 45%);
-line-height: 1.6;
+    color: hsl(0, 0%, 45%);
+    line-height: 1.6;
 }
 
 .contenedor-creaciones {
-max-width: 1200px;
-margin: 4rem auto;
-padding: 0 1rem;
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 1rem;
 }
 
 .cabecera-creaciones {
-display: flex;
-justify-content: space-between;
-align-items: center;
-margin-bottom: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
 }
 
 .cabecera-creaciones h2 {
-font-family: var(--font-heading);
-text-transform: uppercase;
-font-size: 2rem;
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    font-size: 2rem;
 }
 
 .btn {
-padding: 0.5rem 1.5rem;
-border: 1px solid var(--black);
-background: transparent;
-text-transform: uppercase;
-letter-spacing: 3px;
-cursor: pointer;
-transition: all .3s;
+    padding: 0.5rem 1.5rem;
+    border: 1px solid var(--black);
+    background: transparent;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: .3s;
 }
 
 .btn:hover {
-background: var(--black);
-color: var(--white);
+    background: var(--black);
+    color: var(--white);
 }
 
 .contenedor-proyectos {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-gap: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
 }
 
 .item {
-position: relative;
-height: 350px;
-background-size: cover;
-background-position: center;
-display: flex;
-align-items: flex-end;
-padding: 1.5rem;
-color: var(--white);
-font-family: var(--font-heading);
-text-transform: uppercase;
-font-size: 1.5rem;
-cursor: pointer;
-transition: opacity .3s;
+    position: relative;
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 1.5rem;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: opacity .3s;
 }
 
-.item:hover {
-opacity: 0.7;
-}
+.item:hover { opacity: .7; }
 
 .item:nth-child(1) { background-image: url('images/desktop/image-deep-earth.jpg'); }
 .item:nth-child(2) { background-image: url('images/desktop/image-night-arcade.jpg'); }
@@ -176,63 +168,48 @@ opacity: 0.7;
 .item:nth-child(8) { background-image: url('images/desktop/image-fisheye.jpg'); }
 
 .pie {
-background: var(--black);
-color: var(--white);
-padding: 3rem 1rem;
+    background: var(--black);
+    color: var(--white);
+    padding: 3rem 1rem;
 }
 
 .contenedor-pie {
-max-width: 1200px;
-margin: auto;
-display: flex;
-justify-content: space-between;
-align-items: center;
-flex-wrap: wrap;
-gap: 2rem;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
 }
 
 .pie-links {
-display: flex;
-gap: 1.5rem;
+    display: flex;
+    gap: 1.5rem;
 }
 
-.pie-links a {
-position: relative;
-}
-
-.pie-links a::after {
-content: '';
-position: absolute;
-left: 0;
-bottom: -3px;
-width: 0;
-height: 2px;
-background: var(--white);
-transition: width .3s;
-}
-
-.pie-links a:hover::after {
-width: 100%;
-}
+.pie-links a { position: relative; }
 
 @media (max-width: 900px) {
     .contenedor-intro {
-    flex-direction: column;
-    text-align: center;
+        flex-direction: column;
+        text-align: center;
     }
 
-    .intro-texto h2 {
-    margin-top: 2rem;
-    }
+    .intro-texto h2 { margin-top: 2rem; }
 }
 
-
 @media (max-width: 600px) {
-    nav ul {
-    display: none; 
-    }
+    nav ul { display: none; }
 
-    .contenedor-hero h1 {
-    font-size: 2rem;
-    }
+    .contenedor-hero h1 { font-size: 2rem; }
+
+    .item:nth-child(1) { background-image: url('images/mobile/image-deep-earth.jpg'); }
+    .item:nth-child(2) { background-image: url('images/mobile/image-night-arcade.jpg'); }
+    .item:nth-child(3) { background-image: url('images/mobile/image-soccer-team.jpg'); }
+    .item:nth-child(4) { background-image: url('images/mobile/image-grid.jpg'); }
+    .item:nth-child(5) { background-image: url('images/mobile/image-from-above.jpg'); }
+    .item:nth-child(6) { background-image: url('images/mobile/image-pocket-borealis.jpg'); }
+    .item:nth-child(7) { background-image: url('images/mobile/image-curiosity.jpg'); }
+    .item:nth-child(8) { background-image: url('images/mobile/image-fisheye.jpg'); }
 }
